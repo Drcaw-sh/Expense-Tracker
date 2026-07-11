@@ -1,0 +1,29 @@
+.addForm {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    gap: 20%;
+
+    input {
+        border-radius: 0.3rem;
+        border: 1px solid #4a607d6e;
+        height: 25px;
+        padding: 5px;
+        color: rgb(46, 64, 96);
+        width: 30%;
+        font-size: 12px;
+    }
+
+    button {
+        width: 10%;
+        border-radius: 0.3rem;
+        border: 1px solid #4a607d6e;
+        height: 30px;
+        padding-bottom: 5px;
+        padding-top: 5px;
+        color: rgb(246, 243, 235);
+        background-color: #4A607D;
+    }
+}

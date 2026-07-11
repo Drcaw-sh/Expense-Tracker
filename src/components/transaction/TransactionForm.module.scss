@@ -1,0 +1,155 @@
+.Form {
+    width:100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 9px;
+    box-sizing: border-box;
+
+    @media (max-width: 760px) {
+        gap:2px
+    }
+}
+
+.first {
+    width: 100%;
+    display: flex;
+    gap: 1%;
+
+    input {
+        flex: 1;
+        border-radius: 0.3rem;
+        border: 1px solid #4a607d6e;
+        height: 30px;
+        padding: 1px 5px;
+        color: rgb(46, 64, 96);
+        
+        @media (max-width: 500px) {
+            font-size: 9px;
+        }
+
+        @media (max-width: 760px) {
+            height: 15px;
+            font-size: 10px;
+        }
+    }
+
+    input:focus {
+        outline: 0;
+    }
+}
+
+.titleInp {
+    margin-left: 2%;
+}
+
+.amountInp {
+    margin-right: 2%;
+}
+
+.second {
+    width: 100%;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    gap: 1%;
+
+    select {
+        flex: 1;
+        border-radius: 0.3rem;
+        border: 1px solid #4a607d6e;
+        color: rgb(46, 64, 96);
+        height: 25px;
+        text-align: center;
+        
+        @media (max-width: 500px) {
+            font-size: 9px;
+        }
+
+        @media (max-width: 760px) {
+            height: 15px;
+            font-size: 10px;
+        }
+    }
+
+    input {
+        flex: 1;
+        border-radius: 0.3rem;
+        border: 1px solid #4a607d6e;
+        color: rgb(46, 64, 96);
+        height: 23.9px;
+        text-align: center;
+         
+        @media (max-width: 500px) {
+            font-size: 9px;
+        }
+
+        @media (max-width: 760px) {
+            height: 15px;
+            font-size: 10px;
+        }
+    }
+
+    input:focus {
+        outline: 0;
+    }
+
+    select:focus {
+        outline: 0;
+    }
+}
+
+.typeSel {
+    margin-left: 2%;
+     @media (max-width: 500px) {
+            font-size: 9px;
+        }
+}
+
+.dateInp {
+    margin-right: 2%;
+     @media (max-width: 500px) {
+            font-size: 10px;
+        }
+}
+
+.third {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    place-items: center;
+
+    button {
+        width: 50%;
+        height: 35px;
+        border-radius: 1rem;
+        border: 1px solid #4a607d6e;
+        color: rgb(46, 64, 96);
+        padding: 3px 5px;
+        background: #4A607D;
+        color: rgb(246, 243, 235);
+        
+        @media (max-width: 500px) {
+            font-size: 9px;
+        }
+
+        @media (max-width: 760px) {
+            height: 18px;
+            font-size: 10px;
+        }
+    }
+
+    textarea:focus {
+         outline: 0;
+    }
+
+    button:focus {
+        outline: 0;
+    }
+}
+
+.note {
+    margin-left: 2%;
+}
+

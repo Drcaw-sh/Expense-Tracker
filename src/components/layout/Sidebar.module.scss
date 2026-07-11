@@ -1,0 +1,77 @@
+$tablet: 768px;
+$mobile: 480px;
+
+.sidebarContainer {
+    position: fixed;
+    top: 0;
+    left: -20%;
+    width: 20%;
+    height: 100vh;
+    background: var(--header-bg);
+    transition: left 0.3s ease;
+    z-index: 1000;
+    color: var(--bg-color);
+    box-shadow: 0 0 30px rgba(0, 0, 0, 0.15);
+
+    a {
+        color: var(--bg-color);
+        text-decoration: none;
+    }
+
+    a:global(.active) {
+        color: white;
+        font-weight: 800;
+    }
+
+    @media (max-width: $tablet) {
+        width: 35%;
+        left: -35%
+    }
+
+    @media (max-width: $mobile) {
+        width: 50%;
+        left: -50%;
+    }
+}
+
+.openMode {
+    left: 0;
+}
+
+.overlay {
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.1);
+    backdrop-filter: blur(3px);
+    transition: 0.3s;
+    z-index: 999;
+}
+
+.navContainers {
+    display: flex;
+    flex-direction: row;
+    justify-content: flex-start;
+    align-items: center;
+    gap: 10%;
+    padding: 9% 5%;
+    border-radius: 20px;
+    margin: 2% 3%;
+}
+
+.navContainers:hover {
+    background-color: rgb(92, 177, 252);
+}
+
+.topBar {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    margin: 2% 3%;
+
+    button {
+        background-color: var(--header-bg);
+        color: var(--bg-color);
+        border: none;
+    }
+}

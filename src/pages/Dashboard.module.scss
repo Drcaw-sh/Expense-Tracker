@@ -1,0 +1,61 @@
+$tablet: 768px;
+$mobile: 480px;
+
+.pageContainer {
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    margin: 0;
+    padding: 0;
+}
+
+.cardContainer {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    justify-content: stretch;
+    align-items: center;
+    gap: 10%;
+    box-sizing: border-box;
+    background-color: var(--bg-color);
+    margin: 2%;
+    margin-bottom: 15%;
+    margin-top: 0;
+    height: 10vh;
+
+    @media (max-width: $mobile) {
+        place-items: center;
+        gap:2%;
+        height: 90px
+    }
+
+    @media (max-width: 760px) {
+        height: 10px;
+        height: 20%;
+    }
+}
+
+.fullTab {
+    box-sizing: border-box;
+    height: 40vh;
+    background-color: var(--card-bg);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 2%;
+    border-radius: 1rem;
+    margin: 3% 2%;
+    margin-bottom: 10px;
+}
+
+.chartContainer {
+    display: flex;
+    flex-direction: row;
+    min-height: 200px;
+    width: 90%;
+    min-width: 0;
+    justify-content: center;
+    align-items: center;
+    margin: 5%;
+    overflow: hidden;
+}
