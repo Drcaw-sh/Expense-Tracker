@@ -1,6 +1,6 @@
 import { useState } from 'react'
 import styles from "./App.module.scss"
-import { Routes, Route } from 'react-router-dom'
+import { Routes, Route, Navigate } from 'react-router-dom'
 import { NavLink } from 'react-router-dom';
 import { transactions } from "./data/mock";
 import Dashboard from './pages/Dashboard';
@@ -11,24 +11,26 @@ import Wallets from './pages/Wallets';
 import Settings from './pages/Settings';
 import MainContent from './components/layout/MainContent';
 import Login from './pages/Login';
-import Profile from './pages/Profile';
+import { useAuth } from './context/AuthContext';
 
-function App() {
+function App() { 
 
   const [transaction, setTransaction] = useState(transactions);
+
+  const { user } = useAuth();
 
   return (
     <div className={styles.fullPage}>
     <MainContent />
     <Routes>
-        <Route path='/' element={<Dashboard transaction={transaction}/>} />
+        <Route path='/' element={user ? (<Dashboard transaction={transaction}/>):
+      (<Navigate to="/login"/>)} />
+        <Route path='/login' element={<Login />} />
         <Route path='/transaction' element={<Transactions setTransaction={setTransaction} transaction={transaction}/>} />
-        <Route path='/auth'element={<Login />} />
-        <Route path='/profile' element={<Profile />} />
         <Route path='/report' element={<Reports />} />
         <Route path='/categories' element={<Categories />} />
         <Route path='/wallets' element={<Wallets />} />
-        <Route path='/setting' element={<Settings />} />
+        <Route path='/settings' element={<Settings />} />
     </Routes>
     </div>
   )

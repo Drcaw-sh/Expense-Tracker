@@ -23,12 +23,6 @@ export const ExpenseProvider = ({children}) => {
         );
     }, [transactions])
 
-
-
-    const removeExpense = (id) => {
-        setTransactions((prev) => prev.filter((cat) => cat.id !== id))
-    }
-
     const income = transactions.filter(t => t.type === "income")
     .reduce((sum,t) => sum + Number(t.amount), 0);
 
@@ -36,6 +30,8 @@ export const ExpenseProvider = ({children}) => {
     .reduce((sum, t) => sum + Number(t.amount), 0);
 
     const balance = income - expense;
+
+    const transactionCount = transactions.length;
 
     const pieData = transactions.filter(t => t.type === "expense")
     .reduce((acc, curr) => {
@@ -88,7 +84,11 @@ export const ExpenseProvider = ({children}) => {
         setTransactions(prev => [
             addId, ...prev]);
     };
-    
+
+    const deleteTransaction = (id) => {
+        setTransactions((prev) => prev.filter((t) => t.id !== id))
+    }
+
     return (
         <ExpenseContext.Provider
         value={{
@@ -100,7 +100,8 @@ export const ExpenseProvider = ({children}) => {
             balance,
             pieData,
             lineData,
-            removeExpense
+            transactionCount,
+            deleteTransaction
         }}
     >
         {children}

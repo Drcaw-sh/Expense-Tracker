@@ -7,24 +7,16 @@ import { MdMenu } from "react-icons/md";
 import { MdLightMode } from "react-icons/md";
 import styles from "./Header.module.scss"
 import useTheme from '../../context/ThemeContext';
-import { useAuth } from '../../context/AuthContext';
 import { useNavigate } from 'react-router-dom';
+import { useAuth } from '../../context/AuthContext';
 
 const Header = ({onMenuClick}) => {
 
   const { theme, toggleTheme } = useTheme();
 
-  const { user } = useAuth();
+  const { user, logout } = useAuth();
 
   const navigate = useNavigate();
-
-  const handleClick = () => {
-    if (user) {
-        navigate("/profile");
-    } else {
-        navigate("/auth");
-    }
-  }
 
   return (
     <div className={styles.headerContainer}>
@@ -32,7 +24,6 @@ const Header = ({onMenuClick}) => {
             <button onClick={onMenuClick}>
                 <MdMenu className={styles.icons}/>
             </button>
-            <h3>page</h3>
         </div>
         <div className={styles.headerBtns}>
             <button className={styles.notifContainer}>
@@ -46,8 +37,21 @@ const Header = ({onMenuClick}) => {
                 }
                 
             </button>
-            <button onClick={handleClick}>
-                {user ? <MdAccountCircle className={styles.icons}/> : <MdLogin className={styles.icons}/>}
+            <button
+            onClick={() => {
+                if (user) {
+                    logout();
+
+                    navigate("/login");
+                } else {
+                    navigate("/login");
+                }
+            }}>
+                 {user ? (<img
+                          src={user.image}
+                          alt={user.username}
+                          className={styles.profile}/>):
+                 (<MdLogin className={styles.icons}/>) }
             </button>
         </div>
     </div>

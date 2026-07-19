@@ -1,10 +1,11 @@
 import React, { useState } from 'react'
 import styles from './TransactionList.module.scss'
 import { useCategory } from '../../context/CategoryContext'
+import { useExpense } from '../../context/ExpenseContext';
 
 const TransactionList = ({transactions}) => {
 
-    const { removeExpense } = useCategory();
+    const { deleteTransaction } = useExpense();
 
   return (
     <>
@@ -29,6 +30,12 @@ const TransactionList = ({transactions}) => {
                     </td>
                     <td>
                         {t.wallet}
+                    </td>
+                    <td>
+                        <button onClick={() => deleteTransaction(t.id)}
+                            className={styles.remBtn}>
+                            Remove
+                        </button>
                     </td>
                 </tr>
             ))}

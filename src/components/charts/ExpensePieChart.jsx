@@ -11,11 +11,12 @@ import {
 import { useExpense } from '../../context/ExpenseContext';
 
 const COLORS = [
-    "#0088FE",
-    "#00C49F",
-    "#FFBB28",
-    "#FF8042",
-    "#AF19FF"
+   "#00E5A8",
+   "#FF5C7A",
+   "#5B8DEF",
+   "#7C4DFF",
+   "#FFB547",
+   "#38BDF8"
 ];
 
 const ExpensePieChart= () => {
@@ -23,7 +24,7 @@ const ExpensePieChart= () => {
     const { pieData } = useExpense();
 
   return (
-    <ResponsiveContainer width="100%" height={300}
+    <ResponsiveContainer width="80%" height={300}
     className={StyleSheet.pieChart}>
         <PieChart>
             <Pie

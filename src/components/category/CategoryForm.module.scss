@@ -8,10 +8,11 @@
 
     input {
         border-radius: 0.3rem;
-        border: 1px solid #4a607d6e;
+        border: 1px solid var(--border);
         height: 25px;
         padding: 5px;
-        color: rgb(46, 64, 96);
+        color: var(--text-primary);
+        background-color: var(--surface);
         width: 30%;
         font-size: 12px;
     }
@@ -21,9 +22,14 @@
         border-radius: 0.3rem;
         border: 1px solid #4a607d6e;
         height: 30px;
-        padding-bottom: 5px;
-        padding-top: 5px;
-        color: rgb(246, 243, 235);
-        background-color: #4A607D;
+        padding: 3px 8px;
+        color: var(--surface-hover);
+        background-color: var(--secondary);
+    }
+
+    button:hover {
+        background: transparent;
+        color: var(--secondary);
+        border: 1px solid var(--secondary);
     }
 }

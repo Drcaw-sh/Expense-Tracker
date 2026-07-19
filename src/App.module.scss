@@ -1,9 +1,9 @@
 .fullPage {
     background-color: var(--bg-color);
-    height: 100vh;
-    width: 100vw;
+    min-height: 100vh;
+    width: 100%;
     margin: 0;
     box-sizing: border-box;
     padding: 0;
-    margin: 0;
+    overflow: hidden;
 }

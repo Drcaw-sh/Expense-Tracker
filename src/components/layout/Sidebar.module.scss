@@ -7,19 +7,19 @@ $mobile: 480px;
     left: -20%;
     width: 20%;
     height: 100vh;
-    background: var(--header-bg);
+    background: var(--header);
     transition: left 0.3s ease;
     z-index: 1000;
-    color: var(--bg-color);
+    color: var(--text-secondary);
     box-shadow: 0 0 30px rgba(0, 0, 0, 0.15);
 
     a {
-        color: var(--bg-color);
+        color: var(--text-secondary);
         text-decoration: none;
     }
 
     a:global(.active) {
-        color: white;
+        color: var(--text-primary);
         font-weight: 800;
     }
 
@@ -59,7 +59,7 @@ $mobile: 480px;
 }
 
 .navContainers:hover {
-    background-color: rgb(92, 177, 252);
+    background-color: var(--surface-hover);
 }
 
 .topBar {

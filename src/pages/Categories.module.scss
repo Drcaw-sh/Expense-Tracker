@@ -3,8 +3,9 @@
     flex-direction: column;
     justify-content: flex-start;
     align-items: center;
-    height: 80vh;
-    margin: 5%;
+    height: 100%;
+    width: 100%;
+    background-color: var(--bg);
 }
 
 .formContain {
@@ -17,7 +18,7 @@
     flex-direction: column;
     gap: 20px;
     margin-top: 4%;
-    color: var(--text-color)
+    color: var(--text-primary);
 }
 
 .listItems {
@@ -27,18 +28,27 @@
     gap: 20px;
     list-style: none;
 
-    button {
-        border-radius: 1rem;
-        border: 1px solid #4a607d6e;
-        color: var(--text-color);
-        padding: 3px 8px;
-        color: var(--header-bg);
-        background-color: var(--bg-color);
-    }
+   
+}
+
+.sumBtn {
+    border-radius: 1rem;
+    background: transparent;
+    color: var(--secondary);
+    border: 1px solid var(--secondary);
+    padding: 3px 8px;
 }
 
 .sumBtn:hover {
-    background-color: var(--text-color);
-    color: var(--bg-color);
-    border: 1px solid rgb(246, 243, 235);
+    background: var(--surface-hover);
+}
+
+.titleCon {
+    width: 100%;
+    justify-content: flex-start;
+    color: var(--text-primary);
+}
+
+.title {
+    margin-left: 3%;
 }

@@ -1,10 +1,11 @@
-$tablet: 768px;
-$mobile: 480px;
+$first: 950px;
+$second: 540px;
+$third: 480px;
 
 .tTab {
     border-collapse: collapse;
+    color: var(--text-primary);
     width: 90%;
-    color: var(--text-color);
 
     td {
         width: 16%;
@@ -14,15 +15,11 @@ $mobile: 480px;
         border-bottom: 1px solid rgba(46, 64, 96, 0.234);
         font-size: 18px;
 
-        @media (max-width: $tablet) {
-            font-size: 16px;
+        @media (max-width: $second) {
+            font-size: 12px;
         }
 
-        @media (max-width: 670px) {
-            font-size: 13px;
-        }
-
-        @media (max-width: $mobile) {
+        @media (max-width: $third) {
             font-size: 10px;
         }
     }
@@ -30,4 +27,21 @@ $mobile: 480px;
 
 .tTab tr:last-child td {
     border-bottom: none;
+}
+
+.remBtn {
+    border-radius: 1rem;
+    background: transparent;
+    color: var(--primary);
+    border: 1px solid var(--primary);
+    padding: 3px 8px;
+
+    @media (max-width: $third) {
+        width: 60px;
+        font-size: 10px;
+    }
+}
+
+.remBtn:hover {
+    background: var(--surface-hover);
 }

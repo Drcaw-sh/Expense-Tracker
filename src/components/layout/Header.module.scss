@@ -4,10 +4,11 @@
     align-items: center;
     justify-content: space-between;
     margin-bottom: 0;
-    background: var(--header-bg);
-    color: var(--bg-color);
+    background: var(--header);
+    color: var(--text-primary);
     margin-top: 0;
     box-sizing: border-box;
+    height: 60px;
 }
 
 .headerBtns {
@@ -20,7 +21,7 @@
 
     button {
         border: none;
-        background: var(--header-bg);
+        background: var(--header);
         width: 40px;
         height: 40px;
         border-radius: 12px;
@@ -32,7 +33,7 @@
 
 .icons {
     font-size: 20px;
-    color: var(--bg-color);
+    color: var(--text-primary);
 }
 
 .topLeft {
@@ -49,7 +50,7 @@
 
 .notifContainer {
     position: relative;
-    color: var(--bg-color);
+    color: var(--text-primary);
 }
 
 .notifSign {
@@ -67,5 +68,14 @@
     background-color: rgb(250, 0, 0);
     border-radius: 50%;
     padding: 1px;
-    color: var(--bg-color)
+    color: #E6EDF3;
+}
+
+.profile {
+    width: 35px;
+    height: 35px;
+    border: 1px solid var(--border);
+    border-radius: 50%;
+    object-fit: cover;
+    cursor: pointer;
 }

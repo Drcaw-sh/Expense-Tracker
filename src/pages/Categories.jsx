@@ -9,6 +9,9 @@ const Categories = () => {
 
   return (
     <div className={styles.categoryPage}>
+      <div className={styles.titleCon}>
+        <h2 className={styles.title}>Categories</h2>
+      </div>
       <div className={styles.formContain}>
         <CategoryForm />
       </div>

@@ -1,5 +1,78 @@
-.header {
+$third: 480px;
+
+.transactionPage {
+    width: 100%;
+    height: calc(100vh - 60px);
+    background-color: var(--bg);
+    overflow-y: auto;
+}
+
+.headerCon {
+    width: 96%;
     margin: 2%;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+
+    @media (max-width: $third) {
+        margin-bottom: 5%;
+    }
+}
+
+.header {
+    margin: 0;
+    color: var(--text-primary);
+
+    @media (max-width: $third) {
+        font-size: 20px;
+    }
+}
+
+.searchbar {
+    width: 40%;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap:1%;
+
+    @media (max-width: $third) {
+        width: 55%;
+    }
+
+    select {
+        flex: 1;
+        border-radius: 0.3rem;
+        border: 1px solid var(--border);
+        height: 25px;
+        padding: 5px;
+        color: var(--text-primary);
+        background-color: var(--surface);
+        width: 30%;
+        font-size: 12px;
+
+        @media (max-width: $third) {
+            width: 20%;
+            height: 21px;   
+        }
+    }
+
+    input {
+        flex: 2;
+        border-radius: 0.3rem;
+        border: 1px solid var(--border);
+        height: 13px;
+        padding: 5px;
+        color: var(--text-primary);
+        background-color: var(--surface);
+        width: 30%;
+        font-size: 12px;
+
+        @media (max-width: $third) {
+            width: 40%;
+            height: 10px;;   
+        }
+    }
 }
 
 .listContainer {
@@ -7,4 +80,8 @@
     justify-content: center;
     align-items: center;
     margin-top: 2%;
+
+    @media (max-width: $third) {
+        margin-top: 5%;
+    }
 }
