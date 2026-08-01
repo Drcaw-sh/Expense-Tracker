@@ -9,12 +9,15 @@ import styles from "./Header.module.scss"
 import useTheme from '../../context/ThemeContext';
 import { useNavigate } from 'react-router-dom';
 import { useAuth } from '../../context/AuthContext';
+import { useNotif } from '../../context/NotifContext';
 
 const Header = ({onMenuClick}) => {
 
   const { theme, toggleTheme } = useTheme();
 
   const { user, logout } = useAuth();
+
+  const { notif } = useNotif();
 
   const navigate = useNavigate();
 
@@ -26,8 +29,9 @@ const Header = ({onMenuClick}) => {
             </button>
         </div>
         <div className={styles.headerBtns}>
-            <button className={styles.notifContainer}>
-                <div className={styles.notif}>N</div>
+            <button 
+            className={styles.notifContainer}>
+                <div className={styles.notif}>{notif.length}</div>
                 <MdNotifications className={styles.notifSign} />
             </button>
             <button onClick={toggleTheme}>

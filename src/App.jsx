@@ -8,10 +8,11 @@ import Transactions from './pages/Transactions';
 import Reports from './pages/Reports';
 import Categories from './pages/Categories';
 import Wallets from './pages/Wallets';
-import Settings from './pages/Settings';
+
 import MainContent from './components/layout/MainContent';
 import Login from './pages/Login';
 import { useAuth } from './context/AuthContext';
+import Settings from './pages/Settings';
 
 function App() { 
 
@@ -27,7 +28,7 @@ function App() {
       (<Navigate to="/login"/>)} />
         <Route path='/login' element={<Login />} />
         <Route path='/transaction' element={<Transactions setTransaction={setTransaction} transaction={transaction}/>} />
-        <Route path='/report' element={<Reports />} />
+        <Route path='/reports' element={<Reports />} />
         <Route path='/categories' element={<Categories />} />
         <Route path='/wallets' element={<Wallets />} />
         <Route path='/settings' element={<Settings />} />

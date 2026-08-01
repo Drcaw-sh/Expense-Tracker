@@ -18,7 +18,7 @@ const ExpenseLineChart = () => {
     console.log("pie", lineData)
 
   return (
-    <ResponsiveContainer width="80%" height={200}>
+    <ResponsiveContainer width="70%" height={200}>
         <LineChart data={lineData}
         margin={{
                 top: 10,

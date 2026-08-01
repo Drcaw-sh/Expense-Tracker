@@ -78,6 +78,7 @@ const TransactionForm = () => {
             <option value="">Select Wallet</option>
             <option value="cash">Cash</option>
             <option value="bank">Bank</option>
+            <option value="credit">Credit Card</option>
         </select>
 
 

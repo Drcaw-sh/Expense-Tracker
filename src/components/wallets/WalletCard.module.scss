@@ -1,0 +1,29 @@
+$first: 500px;
+$second: 390px;
+
+.container {
+    width: 94%;
+    margin: 3%;
+    flex: 1;
+    background-color: var(--surface);
+    padding: 2px 10px;
+    border-radius: 1rem;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, .03),
+                0 4px 20px rgba(91,141,239,.05);
+    color: var(--text-primary);
+
+    @media (max-width: $first) {
+        font-size: 12px;
+    }
+
+    @media (max-width: $second) {
+        font-size: 10px;
+    }
+}
+
+.titleCon {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+}

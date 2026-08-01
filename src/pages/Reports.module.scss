@@ -1,0 +1,68 @@
+$first: 900px;
+$second: 480px;
+
+.reportPg {
+    height: calc(100vh - 60px);
+    width: 100%;
+    overflow-y: auto;
+    overflow-x: hidden;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    background-color: var(--bg);
+    color: var(--text-primary);
+}
+
+.chartCon {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    width: 90%;
+    margin: 5%;
+    margin-bottom: none;
+
+    @media (max-width: $first) {
+        margin-top: 20px;
+    }
+}
+
+.line {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex: 1;
+}
+
+.pie {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex: 1;
+}
+
+.sumCardCon {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    width: 90%;
+    margin: 5%;
+    margin-bottom: 2%;
+    margin-top: 2%;
+}
+
+.reportCard {
+    width: 30%;
+}
+
+.walCon {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    width: 90%;
+    margin: 5%;
+    margin-top: none;
+    margin-bottom: none;
+}

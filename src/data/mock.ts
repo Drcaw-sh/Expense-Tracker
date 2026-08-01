@@ -1,4 +1,7 @@
-export const transactions = [
+import { Categories } from "../types/category";
+import { Transactions } from "../types/transaction";
+
+export const transactions: Transactions[] = [
     {
         id: 1,
         title: "cap",
@@ -6,7 +9,7 @@ export const transactions = [
         type: "expense",
         category:"Transportation",
         wallet: "cash",
-        date: "2025-07-01"
+        date: "2025-07-01",
     },
     {
         id: 2,
@@ -14,8 +17,8 @@ export const transactions = [
         amount: 390000,
         type: "expense",
         category: "Food",
-        wallet: "bank",
-        date: "2025-07-05"
+        wallet: "credit",
+        date: "2025-07-05",
     },
     {
         id: 3,
@@ -37,7 +40,7 @@ export const transactions = [
     }
 ]
 
-export const mockCategories = [
+export const mockCategories: Categories[] = [
     {
         id: 1,
         name: "Food"

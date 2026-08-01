@@ -1,0 +1,67 @@
+.overlay {
+    position: fixed;
+    inset: 0;
+    background-color: rgba(0,0,0,.4);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.modal {
+    width: 90%;
+    max-width: 500px;
+    background-color: var(--surface);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 5px;
+    padding: 5px;
+    box-shadow: 0 0 30px rgba(0, 0, 0, 0.15);
+    border-radius: 1rem;
+}
+
+.remForm {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    width: 100%;
+    margin-top: 30px;
+    margin-bottom: 30px;
+
+    input {
+        width: 50%;
+        background-color: var(--surface-hover);
+        border: 1px solid var(--border);
+        height: 20px;
+        border-radius: 0.3rem;
+        outline: none;
+        padding: 2px;
+        color: var(--text-primary);
+    }
+
+    button {
+        width: 30%;
+        background-color: var(--primary);
+        color: white;
+        border: none;
+        cursor: pointer;
+        height: 25px;
+        border-radius: 1rem;
+    }
+}
+
+.btnCon {
+    width: 100%;
+    display: flex;
+    justify-content: flex-start;
+    align-items: flex-start;
+
+    button {
+        border: none;
+        background-color: var(--surface);
+        color: var(--text-primary)
+    }
+}

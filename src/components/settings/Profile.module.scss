@@ -1,0 +1,42 @@
+.settingsPg {
+    
+    background-color: var(--bg);
+    color: var(--text-primary);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.profCon {
+    height: 100%;
+    width: 90%;
+    margin: 5%;
+    margin-bottom: 0;
+    background-color: var(--surface);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 3%;
+    border-radius: 1rem;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.03),
+                0 4px 16px var(--glow-primary);
+
+
+    img {
+        width: 150px;
+        height: 150px;
+        border: 1px solid var(--border);
+        border-radius: 50%;
+    }
+
+    button {
+        background-color: var(--secondary);
+        color: #E6EDF3;
+        border: 1px solid var(--border);
+        width: 20%;
+        height: 30px;
+        border-radius: 1rem;
+        cursor: pointer;
+    }
+}
